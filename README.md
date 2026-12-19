@@ -56,24 +56,8 @@ Hands-on experience with Jenkins pipeline automation, Maven, SonarQube, Nexus, D
 
 ## Repository Structure
 
-dockerwebapp/
-│
-├── src/
-├── pom.xml
-├── Jenkinsfile
-├── Docker-app/
-│   └── Dockerfile
-├── Docker-db/
-│   └── Dockerfile
-├── compose.yml
-├── README.md
-├── .gitignore
-└── screenshots/
-    ├── jenkins-pipeline.png
-    ├── sonarqube.png
-    ├── nexus.png
-    ├── trivy-scan.png
-    └── docker-swarm.png
+<img width="377" height="460" alt="image" src="https://github.com/user-attachments/assets/fe00ed48-441a-40b1-9407-8b134f1015e0" />
+
 
 ## Repository
 
